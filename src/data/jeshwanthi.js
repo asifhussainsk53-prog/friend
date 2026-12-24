@@ -244,7 +244,15 @@ export const jeshwanthiData = {
     }
   },
 
-  // 7. Her Four Best Friends 🫂
+  // 7. A Special Person in Her Life
+  specialPerson: {
+    name: "Rajesh Annaya",
+    summary: "Rajesh Annaya has held a special place in Jeshwanthi’s life since childhood. No one holds a place equal to his. Among all the people close to her, he comes first. His bond with her is one of a kind, and no one else comes before him.",
+    image: "https://plain-apac-prod-public.komododecks.com/202612/24/KJntp4qGC1uQCsxiTGFT/image.jpg",
+    originalUrl: "https://kommodo.ai/i/KJntp4qGC1uQCsxiTGFT"
+  },
+
+  // 8. Her Four Best Friends 🫂
   friends: {
     sectionTitle: "Four Beautiful Souls, Countless Beautiful Memories",
     subtitle: "Some friendships turn ordinary moments into memories we keep forever.",
@@ -278,8 +286,8 @@ export const jeshwanthiData = {
         relation: "Best Friend",
         caption: "Friendship becomes beautiful when little moments turn into lasting memories.",
         memoryNote: "Every snapshot, every adventure, every small coffee or ice cream run turned into golden keepsakes for life.",
-        image: null, // Keep placeholder until photo is provided; easy to add URL or path anytime
-        originalUrl: null,
+        image: "https://plain-apac-prod-public.komododecks.com/202612/24/A3rjUqPnOnXefP3T73go/image.jpg",
+        originalUrl: "https://kommodo.ai/i/A3rjUqPnOnXefP3T73go",
         badge: "Golden Heart 💛"
       },
       {

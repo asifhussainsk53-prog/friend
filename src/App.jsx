@@ -6,6 +6,7 @@ import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import About from './components/About';
 import Family from './components/Family';
+import SpecialPerson from './components/SpecialPerson';
 import BestFriends from './components/BestFriends';
 import Gallery from './components/Gallery';
 import TraditionalLooks from './components/TraditionalLooks';
@@ -26,6 +27,7 @@ export default function App() {
       'hero',
       'about',
       'family',
+      'special-person',
       'friends',
       'gallery',
       'traditional',
@@ -73,7 +75,10 @@ export default function App() {
         {/* 6. Her Family — The People Closest to Her Heart */}
         <Family data={jeshwanthiData.family} />
 
-        {/* 7. Her Four Best Friends */}
+        {/* 7. A Special Person in Her Life */}
+        <SpecialPerson data={jeshwanthiData.specialPerson} />
+
+        {/* 8. Her Four Best Friends */}
         <BestFriends data={jeshwanthiData.friends} />
 
         {/* 8. Photo Gallery — Her Beautiful Memories */}
